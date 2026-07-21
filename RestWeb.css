@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+*{
+    font-family: "Roboto";
+/*Navbar Section*/
+
+}
+.logo {
+    height: 45px;
+    width: 65px;
+    padding: 0px;
+    margin: 0px;
+    border: 0cap;
+    margin-left: 100px;
+}
+.container-fluid {
+    background-size: cover;
+}
+
+.bg-container {
+    background-image: url("backgroundimage.avif");
+    background-size: cover;
+    height: 90vh;
+    
+}
+.banner {
+    
+    margin: 0px;
+    line-height: 45px;
+}
+
+.heading {
+    font-family: "Roboto";
+    font-size: 45px;
+    font-weight: 300;
+    color: white;
+}
+
+.paragraph {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: normal;
+    color: white;
+}
+.btn-view {
+    margin-right: 10px;
+}
+
+/* Why Choose Us? Section*/
+
+
+.wcu-section {
+    background-color: #f9fbfe;
+}
+.wcu-section-heading {
+    color: #183b56;
+    font-weight: bold;
+    font-family: "Roboto";
+    font-size: 28px;
+}
+.wcu-section-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+.wcu-card {
+    background-color: white;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #e5eaf4;
+    border-radius: 16px;
+}
+.wcu-card-image {
+    height: 75px;
+    width: 100px;
+}
+.wcu-card-heading {
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 22px;
+    color: #323f4b;
+}
+.wcu-card-description {
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #7b8794;
+}
+.offer {
+    color: #323f4b;
+    font-weight: 600;
+    font-style: italic;
+}
+
+/*Menu Section*/
+
+.menu-section {
+    background-color: white;
+}
+.menu-section-card {
+    border-radius: 16px;
+}
+.menu-section-heading {
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+    color: #183b56;
+}
+.menu-section-card-image {
+    border-radius: 16px;
+}
+.menu-section-card-heading {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 500;
+}
+.menu-item-link {
+    color: #d0b200;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/*Healthy Food Section*/
+.hf-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: 700;
+}
+.hf-section-description {
+    color: #7b8794;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 300;
+}
+.hf-button {
+    padding: 10px 20px;
+    background-color: #dfc21f;
+    color: white;
+    border: 0px;
+    border-radius: 8px;
+    /*Gradiants*/
+    background-image: linear-gradient(#d0b200,#a58d00);
+}
+.hf-button:hover {
+    background-color: #f9fbfe;
+    color: #dfc21f;
+    transform: translateY(3px);
+    border: 3px solid #dfc21f;
+}
+/*Delivery & Payment Section*/
+.dap-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: 700;
+}
+.dap-section-description {
+    color: #7b8794;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 300;
+}
+.payment-image {
+    width: 130px;
+    height: 100px;
+}
+
+/*Thanking Customer Section*/
+.tc-section {
+    background-color: rgb(255, 254, 186);
+}
+.tc-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: 700;
+}
+.tc-section-description {
+    color: #7b8794;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 300;
+}
+/*Model Section*/
+.tc-section-model-title {
+    color: #d0b200;
+    font-weight: 800;
+}
+/*Gradient*/
+.linear-gradient-background {
+    height: 100vh;
+    background-image: linear-gradient(to right,#2196f3,#f44336);
+}
+.radial-gradient-background {
+    background-image: radial-gradient(#fff8db,#fae38c);
+}
+/*Footer Section( Follow Us )*/
+.footer-section {
+    text-align: center;
+}
+.footer-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: 700;
+}
+.footer-section-image {
+    border-radius: 45px;
+    height: 70px;
+    width: 70px;
+}
+.icon-container {
+    width: 80px;
+    height: 80px;
+    background-color: #faf7e8;
+    padding-top: 13px;
+    margin: 15px;
+    border-radius: 40px;
+}
+.icon {
+    color: #d0b200;
+    font-size: 35px;
+    margin: 10px;
+}
